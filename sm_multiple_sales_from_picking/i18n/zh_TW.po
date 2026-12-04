@@ -1,0 +1,55 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 18:38+0000\n"
+"PO-Revision-Date: 2026-12-03 18:38+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_multiple_sales_from_picking
+#: model:ir.module.module,shortdesc:base.module_sm_multiple_sales_from_picking
+msgid "Batch Sales Quotations from Transfers"
+msgstr "轉讓大量銷售報價"
+
+#. module: sm_multiple_sales_from_picking
+#: model:ir.module.module,summary:base.module_sm_multiple_sales_from_picking
+msgid "Batch Sales Quotations from Transfers with linked source documents"
+msgstr "帶有連結來源文件的轉移批量銷售報價"
+
+#. module: sm_multiple_sales_from_picking
+#: model:ir.actions.server,name:sm_multiple_sales_from_picking.action_sales_per_transfer
+msgid "Create Quotations per Transfer"
+msgstr "每次轉帳建立報價"
+
+#. module: sm_multiple_sales_from_picking
+#: model:ir.model.fields,field_description:sm_multiple_sales_from_picking.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "顯示名稱"
+
+#. module: sm_multiple_sales_from_picking
+#. odoo-python
+#: code:addons/sm_multiple_sales_from_picking/models/conversion.py:0
+msgid "Generated Quotations"
+msgstr "產生的報價"
+
+#. module: sm_multiple_sales_from_picking
+#: model:ir.model.fields,field_description:sm_multiple_sales_from_picking.field_stock_picking__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_multiple_sales_from_picking
+#: model:ir.model,name:sm_multiple_sales_from_picking.model_stock_picking
+msgid "Transfer"
+msgstr "轉移"
+
+#. module: sm_multiple_sales_from_picking
+#: model:ir.ui.menu,name:sm_multiple_sales_from_picking.menu_batch_transfers
+msgid "Transfers for Batch Quotations"
+msgstr "大量報價轉帳"
